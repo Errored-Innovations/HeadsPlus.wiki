@@ -1,0 +1,3 @@
+## We just finished moving, but we haven't been able to get onto the wiki yet...
+
+For the older wiki, check here for now: https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki
