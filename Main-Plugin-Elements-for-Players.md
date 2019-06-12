@@ -1,4 +1,3 @@
-# Main Plugin Elements for the Players
 
 There is a lot of feedback I've had over the period of time I've been developing this plugin regarding the wiki, and this was one of the pages requested the most, so whether you're a server owner, a moderator or simply a player with the plugin running on a server you play on... welcome to the world of HeadsPlus!
 
