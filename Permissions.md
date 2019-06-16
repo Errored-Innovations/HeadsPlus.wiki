@@ -1,6 +1,11 @@
 A full list of permissions in the plugin, to put it simply...
 
 Contents:
+- [Master permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#master-permissions)
+- [Feature permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#feature-permissions)
+- [Main command permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#main-command-permissions)
+- [Bypass permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#bypass-permissions)
+- [Misc. permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#misc-permissions)
 
 ## Master permissions
 
