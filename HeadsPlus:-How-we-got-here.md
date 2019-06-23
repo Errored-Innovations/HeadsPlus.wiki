@@ -7,6 +7,8 @@ Contents:
 
 So a lil bit about myself as the author of HeadsPlus - my name is Error, otherwise known as TM or Holly, I'm currently 16 years old and have been a plugin developer for two and a half years now!
 
+![<has my pretty face loaded yet?>](https://i.imgur.com/YT0XOMU.png)
+
 From the very beginning, I started to play Minecraft when I was nine years old and barely understood a thing about it, so it took me about 2 years or something for me to understand how to actually play the game. By that time, I became a well-known member on a server otherwise known as Lucid Dreams, which I was hired as staff on a year onwards and then - in September 2018 - I was handed the position of Owner!
 
 Obviously, plugin development isn't the only area I specialize in, as I also do a lot of mathematics outside of school and also drawing. In the future, I not only plan on going onto doing modding in Minecraft, but I also plan on going to do modding in another game known as Stardew Valley, and maybe I'll even make another version of HeadsPlus to go with it. The possibilities at this point are endless...
