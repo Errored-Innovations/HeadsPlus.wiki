@@ -14,3 +14,7 @@ So far:
   - [Main command permissions (/hp)](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#main-command-permissions)
   - [Bypass permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#bypass-permissions)
   - [Misc. permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions#misc-permissions)
+- [How to use the plugin's features](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players)
+  - [Mob drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#collecting-heads-from-mobs)
+  - [Selling heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#selling-heads-from-mobs)
+  - [Crafting heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#crafting-heads)
