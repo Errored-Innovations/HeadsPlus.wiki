@@ -9,6 +9,7 @@ Contents:
 - [Theme colours](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-4-theme-colours)
 - [Perks](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-5-perks)
 - [Mechanics](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-6-mechanics)
+- [Addhead](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-7-addhead)
 
 ## Section 1: Blacklisting
 
@@ -138,6 +139,10 @@ This was an April Fool's joke but the name says it all. I'm being serious. It do
 
 Allows mask effects to be applied when you place a specific mob's head on your head. Effects can be modified in heads.yml.
 ## Section 6: Mechanics
+
+### larger-menus
+
+Increases capacity of heads, challenges and sellhead menu. (Needs fixing?)
 ### theme
 
 Sets the theme for the plugin, aka changing the colours of things such as the help menu.
@@ -189,3 +194,23 @@ Decides whether to enable the anvil GUI when searching for heads in the heads se
 ### mythicmobs
 
 Decides whether to not drop heads if an entity comes from MythicMobs - meaning that if it is a MM mob, it won't drop heads.
+
+## Section 7: Autograb
+
+Autograb was an interesting feature introduced by jascotty2, of which meant your players' heads could be added to customheads.yml. Options include:
+
+### enabled
+
+Decides whether the feature should grab players' heads as soon as they join.
+### add-as-enabled
+
+When the player's head is added to customheads.yml, it can also come up in /heads.
+### section
+
+Decides the section as to where the player's head goes in customheads.yml.
+### title
+
+Decides the title of the created section.
+### price
+
+Decides the default price of the player's head.
