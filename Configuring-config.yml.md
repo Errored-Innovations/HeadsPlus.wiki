@@ -3,7 +3,12 @@
 Whilst the others may be more straightforward, the main config, config.yml, isn't so straightforward. There are so many options and features that may change the plugin completely - perks and mechanics, dear GOD. But fear not - we've got you covered.
 
 Contents:
-
+- [Blacklisting](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-1-blacklist)
+- [Whitelisting](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-2-whitelist)
+- [MySQL setup](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-3-mysql)
+- [Theme colours](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-4-theme-colours)
+- [Perks](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-5-perks)
+- [Mechanics](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-6-mechanics)
 
 ## Section 1: Blacklisting
 
@@ -55,7 +60,21 @@ If you're familiar with MySQL, you're capable of storing data that HeadsPlus use
 
 It's pretty straightfoward overall:
 
-Option "host": The name of the database's host, e.g "localhost". Option "port": The port for the database, e.g 3306. Option "database": The name of the database that the data is being saved to. Option "username": The name of the user that will allow the plugin to access the server database. Option "password": The password that grants access to the user mentioned above. Option "enabled": Decides whether the plugin should use MySQL or not.
+### host 
+
+The name of the database's host, e.g "localhost". Option "port": The port for the database, e.g 3306. 
+### database
+
+The name of the database that the data is being saved to. 
+### username 
+
+The name of the user that will allow the plugin to access the server database. 
+### password 
+
+The password that grants access to the user mentioned above. 
+### enabled 
+
+Decides whether the plugin should use MySQL or not.
 ## Section 4: theme-colours
 
 Theme colours change the colours that come up in the help menu or head info menu and such. You shouldn't change the "plugin-theme-dont-change" option, otherwise your theme won't change!
