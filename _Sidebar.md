@@ -18,3 +18,4 @@ So far:
   - [Mob drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#collecting-heads-from-mobs)
   - [Selling heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#selling-heads-from-mobs)
   - [Crafting heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#crafting-heads)
+- [Config.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-config.yml)
