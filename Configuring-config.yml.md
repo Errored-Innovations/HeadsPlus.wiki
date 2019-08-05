@@ -3,13 +3,13 @@
 Whilst the others may be more straightforward, the main config, config.yml, isn't so straightforward. There are so many options and features that may change the plugin completely - perks and mechanics, dear GOD. But fear not - we've got you covered.
 
 Contents:
-- [Blacklisting](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-1-blacklist)
-- [Whitelisting](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-2-whitelist)
-- [MySQL setup](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-3-mysql)
-- [Theme colours](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-4-theme-colours)
-- [Perks](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-5-perks)
-- [Mechanics](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-6-mechanics)
-- [Addhead](https://github.com/Thatsmusic99/HeadsPlus-Archived/wiki/Basic-Configuration#section-7-addhead)
+- [Blacklisting](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#section-1-blacklist)
+- [Whitelisting](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#section-2-whitelist)
+- [MySQL setup](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#section-3-mysql)
+- [Theme colours](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#section-4-theme-colours)
+- [Perks](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#section-5-perks)
+- [Mechanics](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#section-6-mechanics)
+- [Autograb](https://github.com/Thatsmusic99/HeadsPlus/wiki/Basic-Configuration#section-7-autograb)
 
 ## Section 1: Blacklisting
 
