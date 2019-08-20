@@ -23,6 +23,8 @@ On its own, HeadsPlus was originally developed by a single developer, but has re
 - Niestrat99 (German)
 - AlanS53 (Spanish)
 - Alexisparis007 (French)
+- Gurbiel (Polski)
+- Mistermychciak (Polski - Corrections)
 
 ## Reasonable reviewers
 Either users who write the plugin's reviews to their fullest or have been using the plugin long enough to give a certain viewpoint on it and what can be improved.
