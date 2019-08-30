@@ -56,5 +56,5 @@ Displays the top player's name in a specific category, a specific mob type, and 
 
 Examples:
 
-%headsplus_top_selling_total_0_player% - %headsplus_top_selling_total_0_score% (Thatsmusic99 - 236)
-%headsplus_top_hunting_zombie_3_player% - %headsplus_top_hunting_zombie_3_score% (Basher372 - 42)
+    %headsplus_top_selling_total_0_player% - %headsplus_top_selling_total_0_score% (Thatsmusic99 - 236)
+    %headsplus_top_hunting_zombie_3_player% - %headsplus_top_hunting_zombie_3_score% (Basher372 - 42)
