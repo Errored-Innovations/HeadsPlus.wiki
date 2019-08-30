@@ -19,3 +19,4 @@ So far:
   - [Selling heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#selling-heads-from-mobs)
   - [Crafting heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#crafting-heads)
 - [Config.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-config.yml)
+- [Placeholders](https://github.com/Thatsmusic99/HeadsPlus/wiki/Plugin-Placeholders)
