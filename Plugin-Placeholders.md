@@ -13,19 +13,9 @@ Displays the number of challenges that you've completed.
 ### %headsplus_level%
 
 Displays the current level you're at.
-### %headsplus_hunting_<Mob type>%
+### %headsplus_hunting_[Mob type]%
 
-Displays the total number of heads dropped from hunting, where <Mob type> is a selected type of mob.
-
-Examples include:
-- total
-- pig
-- cavespider
-- irongolem
-
-### %headsplus_crafting_<Mob type>%
-
-Displays the total number of heads retrieved from crafting, where <Mob type> is a selected type of mob.
+Displays the total number of heads dropped from hunting, where [Mob type] is a selected type of mob.
 
 Examples include:
 - total
@@ -33,9 +23,19 @@ Examples include:
 - cavespider
 - irongolem
 
-### %headsplus_selling_<Mob type>%
+### %headsplus_crafting_[Mob type]%
 
-Displays the total number of heads sold by the player, where <Mob type> is a selected type of mob.
+Displays the total number of heads retrieved from crafting, where [Mob type] is a selected type of mob.
+
+Examples include:
+- total
+- pig
+- cavespider
+- irongolem
+
+### %headsplus_selling_[Mob type]%
+
+Displays the total number of heads sold by the player, where [Mob type] is a selected type of mob.
 
 Examples include:
 - total
