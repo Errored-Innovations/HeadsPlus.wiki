@@ -81,6 +81,10 @@ headsplus.maincommand.debug - Prints a debug report into plugins/HeadsPlus/debug
 
 headsplus.maincommand.head - Displays information about a specific head.
 
+headsplus.maincommand.xp - Allows you to modify and view other players' XP or even your own.
+
+headsplus.maincommand.complete - Allows you to complete a challenge using /hp complete <Challenge name>. To do this for other players, use the permission headsplus.maincommand.complete.others.
+
 ## Bypass permissions
 
 headsplus.bypass.blacklist - Bypasses the blacklist.
