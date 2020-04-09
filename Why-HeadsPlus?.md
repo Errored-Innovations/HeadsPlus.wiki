@@ -5,9 +5,12 @@ Okay, the first point there was kind of a joke, but it was quite literally the r
 
 So, what actually sets the different heads plugins apart within the Spigot community, and would HeadsPlus be the right one for you?
 
+This is where I do describe the features in extreme amounts of details so feel free to skip to the bits you're interested in.
+
 ## Contents
 - [Mob Drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F#mob-drops)
-- [Head Retrievals]
+- [Head Retrievals](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F#head-retrieval)
+  - [/head](
 
 ## Mob drops
 One of the very first features of HeadsPlus was the ability to get head drops from mobs, which has grown in multiple ways to become more extensive and configurable, far more compared to other plugins.
@@ -61,3 +64,10 @@ In similarity to the paid plugin EpicHeads, the plugin also allows you to collec
 And in relation to HeadDatabase? It's fairly simple - for those complaining about the plugin being premium, HeadsPlus is redirected to as the best free alternative, likely due to its limited heads and providing an insight into whether server owners do require such a feature and need more. So if you're considering HeadDatabase, feel free to give HeadsPlus a try first, and if you need more, go ahead and give Arcy some love, please!
 
 There are no planned new features for HeadsPlus's /heads system right now, with head bundles being moved onto HeadsPlusCREATION instead.
+
+### Picking up Heads/middle-clicking
+Before and even during the HeadsPlus era, I was always super confused as to how my boyfriend was able to pick up heads in his client and even have the texture on those heads. Like, what the hell, was that witchery or just plain hacks? Although to be honest, I never really bothered to ask, so I'll just assume both.
+
+Then a pull request was made so you can middle-click heads and it'll set the texture of those heads when you pick them up in your inventory, all with the power of HeadsPlus.
+
+What the hell.
