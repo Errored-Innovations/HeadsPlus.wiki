@@ -7,6 +7,7 @@ So, what actually sets the different heads plugins apart within the Spigot commu
 
 ## Contents
 - [Mob Drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F#mob-drops)
+- 
 
 ## Mob drops
 One of the very first features of HeadsPlus was the ability to get head drops from mobs, which has grown in multiple ways to become more extensive and configurable, far more compared to other plugins.
@@ -24,3 +25,5 @@ Whilst mob drops are clearly highlighted quite a lot, I would also like to note 
 Does all of this sound fairly daunting? Don't worry; a lot of this is automatically set up for you, including all the textures, chances, prices and looting enchantment support (which is enabled by default). So just install the plugin, let it set itself up, and unless you want to make some changes to parts of the configuration, you're good to go!
 
 In the future, I am looking to provide MythicMobs support. In HeadsPlus's future premium spin-off, HeadsPlusCREATION, head drops are expected to have a lot more decoration such as particles, animation and coloured glow, where some of these features may also appear in HeadsPlus.
+
+The configuration file that handles the majority of this is called heads.yml, which is renamed to mobs.yml in v6.10.
