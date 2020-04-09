@@ -6,7 +6,7 @@ Okay, the first point there was kind of a joke, but it was quite literally the r
 So, what actually sets the different heads plugins apart within the Spigot community, and would HeadsPlus be the right one for you?
 
 ## Contents
-- [Mob Drops]
+- [Mob Drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F#mob-drops)
 
 ## Mob drops
 One of the very first features of HeadsPlus was the ability to get head drops from mobs, which has grown in multiple ways to become more extensive and configurable, far more compared to other plugins.
