@@ -1,7 +1,4 @@
-We're working on it ;)
-
-So far:
-
+# Contents
 - [Home](https://github.com/Thatsmusic99/HeadsPlus/wiki)
 ### [Commands](https://github.com/Thatsmusic99/HeadsPlus/wiki/Commands)
 - [Standalone commands](https://github.com/Thatsmusic99/HeadsPlus/wiki/Commands#standalone-commands)
