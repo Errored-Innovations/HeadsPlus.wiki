@@ -15,19 +15,31 @@ This is where I do describe the features in extreme amounts of details so feel f
 ## Mob drops
 One of the very first features of HeadsPlus was the ability to get head drops from mobs, which has grown in multiple ways to become more extensive and configurable, far more compared to other plugins.
 
-Unlike many heads plugins, HeadsPlus takes into account the conditions of an entity itself, and does this for all entities. For example, you have several genes of pandas including the playful, lazy and worried gene, where each panda has a separate texture for those genes. With this example, HeadsPlus takes in the panda's gene and returns the head which is used for this gene. Other examples include parrots, cats, llamas and many more!
+### Condition-dependent heads
+Unlike many heads plugins, HeadsPlus takes into account the conditions of an entity itself and does this for all entities. For example, you have several genes of pandas including the playful, lazy and worried gene, where each panda has a separate texture for those genes. With this example, HeadsPlus takes in the panda's gene and returns the head which is used for this gene. Other examples include parrots, cats, llamas and many more!
 
 In addition to this, HeadsPlus also has a double-condition system for bees and villagers, meaning it can take in multiple conditions - for bees, this is whether the bee is angry or not, and also whether the bee has pollen. For villagers in versions 1.14 and above, this considers the profession of the villager and also the biome they're in. However, to cut down config size, this is not in the configuration by default and will be made available in the future on Github.
 
+### Custom Textures and MHF
 Another important feature in HeadsPlus's mob drops is also that they use a mixture of MHF heads (officially created by Mojang to cater towards map creators) but also custom textures which are uploaded onto Minecraft as skins originally. Because Mojang allows these textures to be added onto player heads, you're not just restricted to MHF heads and other player heads which are hard to find and also prone to changing; custom textures stay with you forever, no matter what. Unless Mojang removes them, which I doubt happens on a regular basis.
 
+### Looting
 HeadsPlus also supports the looting enchantment, meaning that either head drop chances are increased or head drop numbers are increased.
 
+### Player head drops
 Whilst mob drops are clearly highlighted quite a lot, I would also like to note that players are able to drop their heads as well when they die. However, it is often recommended to make it so that a killer is required for the head to drop, otherwise, you open yourself to potential exploits whilst the selling feature is enabled.
 
 Does all of this sound fairly daunting? Don't worry; a lot of this is automatically set up for you, including all the textures, chances, prices and looting enchantment support (which is enabled by default). So just install the plugin, let it set itself up, and unless you want to make some changes to parts of the configuration, you're good to go!
 
+### In the future
 In the future, I am looking to provide MythicMobs support. In HeadsPlus's future premium spin-off, HeadsPlusCREATION, head drops are expected to have a lot more decoration such as particles, animation and coloured glow, where some of these features may also appear in HeadsPlus.
+
+### Summary
+➤ HeadsPlus uses a special system where it keeps track of an entity's conditions and can thus drop heads for a specific mob texture.
+
+➤ The looting enchantment is supported when retrieving heads and can either increase the chance of the heads dropping or increase the number of heads that drop.
+
+➤ HeadsPlus uses a mixture of player heads but also custom textures to create more opportunities for head drops. In the future, head drops will all rely on custom textures by default but will still allow 
 
 The configuration file that handles the majority of this is called heads.yml, which is renamed to mobs.yml in v6.10.
 
