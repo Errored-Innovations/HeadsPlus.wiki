@@ -14,6 +14,18 @@ Here lies the guide to HeadsPlus, an advanced heads plugin of which aims to fill
 
 ➤ You will also need a permissions plugin if you want to assign players to groups when they complete challenges; if you want to host a big and public server too, permission plugins are often considered essential. I personally recommend using [LuckPerms](https://www.spigotmc.org/resources/luckperms-an-advanced-permissions-plugin.28140/) as it is frequently updated and more accessible compared to other permission plugins.
 
+## Installation
+
+Installing the plugin is like every other plugin you'll ever install:
+
+➤ Download the plugin off [SpigotMC](https://www.spigotmc.org/resources/headsplus-1-8-x-1-15-x.40265/), or one of the snapshots on [Github](https://github.com/Thatsmusic99/HeadsPlus/releases).
+
+➤ Upload the jar file into the plugins folder of your server. If you do not have this folder, it is likely that you either haven't accepted the EULA (which is required before starting your server and is very important!), or you are running a Vanilla server; HeadsPlus runs on Spigot servers and is compatible with hopefully all of the Spigot forks (Paper, Tuinity, TacoSpigot and many more). It is not intended to work on Bukkit, but does have a few fail-safes for Spigot methods, however I cannot guarantee its functionality.
+
+➤ Restart the server, and the plugin will set itself up. 
+
+➤ If you want to allow crafting on your server, please make sure you have all creative mode worlds blacklisted (/hp blacklistwadd <World name>), then change "craft-heads" in config.yml (Perks section) to true, then reload the configuration (/hp reload). If you do not blacklist creative mode worlds, you open yourself up to a lot of exploits.
+
 ## Support
 
 Including this documentation, we do have several support services for HeadsPlus.
