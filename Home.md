@@ -24,7 +24,7 @@ Installing the plugin is like every other plugin you'll ever install:
 
 ➤ Restart the server, and the plugin will set itself up. 
 
-➤ If you want to allow crafting on your server, please make sure you have all creative mode worlds blacklisted (/hp blacklistwadd <World name>), then change "craft-heads" in config.yml (Perks section) to true, then reload the configuration (/hp reload). If you do not blacklist creative mode worlds, you open yourself up to a lot of exploits.
+➤ If you want to allow crafting on your server, please make sure you have all creative mode worlds blacklisted (/hp blacklistwadd \<World name\>), then change "craft-heads" in config.yml (Perks section) to true, then reload the configuration (/hp reload). If you do not blacklist creative mode worlds, you open yourself up to a lot of exploits.
 
 ## Support
 
