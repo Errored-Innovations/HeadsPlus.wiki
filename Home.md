@@ -6,7 +6,7 @@ Here lies the guide to HeadsPlus, an advanced heads plugin of which aims to fill
 ## Requirements
 ➤ Your server version must be a minimum of 1.8 to a maximum of 1.15.2 (last updated: 09/04/2020). HeadsPlus will always be primarily tested on the latest version, which is 1.15.2, so any bugs on older versions are less likely to be caught and rely on your input.
 
-➤ 1.7.10 is out of the question. No. Please update your server.
+➤ 1.7.10 is out of the question. No. Please update your server. In addition to this point, skulls were made more effective and useful in 1.8, whilst the system for them in 1.7.10 and older was awful.
 
 ➤ A Java version of 8 or later. HeadsPlus is written in Java 8, however it is tested using OpenJDK 11.
 
