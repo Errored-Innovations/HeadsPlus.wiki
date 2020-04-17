@@ -1,5 +1,6 @@
 ## Contents
 - [Home](https://github.com/Thatsmusic99/HeadsPlus/wiki)
+- [FAQ](https://github.com/Thatsmusic99/HeadsPlus/wiki/Common-Issues-and-Questions)
 ### [Commands](https://github.com/Thatsmusic99/HeadsPlus/wiki/Commands)
 - [Standalone commands](https://github.com/Thatsmusic99/HeadsPlus/wiki/Commands#standalone-commands)
 - [Blacklist/whitelist commands](https://github.com/Thatsmusic99/HeadsPlus/wiki/Commands#blacklistwhitelist-commands)
