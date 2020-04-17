@@ -8,14 +8,14 @@ So, what actually sets the different heads plugins apart within the Spigot commu
 This is where I do describe the features in extreme amounts of details so feel free to skip to the bits you're interested in.
 
 ## Contents
-- [Mob Drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F#mob-drops)
-  - [Condition Dependencies](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list---Summaries#condition-dependent-heads)
-  - [Custom Textures and MHF](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list---Summaries#custom-textures-and-mhf)
-  - [Looting Support](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list---Summaries#looting)
-  - [Player Head drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list---Summaries#player-head-drops)
-  - [Future Plans](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list---Summaries#in-the-future)
-  - [Summary](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list---Summaries#summary)
-- [Head Retrievals](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F#head-retrieval)
+- [Mob Drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list---Summaries#summary)
+  - [Condition Dependencies](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list-and-Summaries#condition-dependent-heads)
+  - [Custom Textures and MHF](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list-and-Summaries#custom-textures-and-mhf)
+  - [Looting Support](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list-and-Summaries#looting)
+  - [Player Head drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list-and-Summaries#player-head-drops)
+  - [Future Plans](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list-and-Summaries#in-the-future)
+  - [Summary](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list-and-Summaries#summary)
+- [Head Retrievals](https://github.com/Thatsmusic99/HeadsPlus/wiki/Why-HeadsPlus%3F-Full-feature-list-and-Summaries#head-retrieval)
   - [/head](
 
 ## Mob drops
