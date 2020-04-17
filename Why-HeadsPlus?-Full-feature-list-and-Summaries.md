@@ -79,7 +79,7 @@ You can also select which heads are your favourite in the GUI (achieved through 
 
 In similarity to the paid plugin EpicHeads, the plugin also allows you to collect players' heads in one section when they first join, although this is disabled by default due to trouble caused by it, which will be addressed in the near future. This was not even a feature written by myself, but by a Songoda plugin developer (publisher of EpicHeads), jascotty2.
 
-And in relation to HeadDatabase? It's fairly simple - for those complaining about the plugin being premium, HeadsPlus is redirected to as the best free alternative, likely due to its limited heads and providing an insight into whether server owners do require such a feature and need more. So if you're considering HeadDatabase, feel free to give HeadsPlus a try first, and if you need more, go ahead and give Arcy some love, please!
+And in relation to HeadDatabase? It's fairly simple - for those complaining about the plugin being premium, HeadsPlus is redirected to as the best free alternative, likely due to its limited heads and providing an insight into whether server owners do require such a feature and need more. So if you're considering HeadDatabase, feel free to give HeadsPlus a try first, and if you need more, go ahead and give Arcy some love!
 
 There are no planned new features for HeadsPlus's /heads system right now, with head bundles being moved onto HeadsPlusCREATION instead.
 
@@ -89,3 +89,8 @@ Before and even during the HeadsPlus era, I was always super confused as to how 
 Then a pull request was made so you can middle-click heads and it'll set the texture of those heads when you pick them up in your inventory, all with the power of HeadsPlus.
 
 What the hell.
+
+### Autograb (/addhead)
+The autograb feature is a feature I mentioned above, added into the plugin by jascotty2.
+
+When it is enabled, the plugin will listen for whenever a player joins, 
