@@ -1,5 +1,6 @@
-# Common Issues and Questions
 Here we have a list of commonly asked questions and issues about HeadsPlus with their provided answers.
+
+More will likely be added over time the more a specific question is queried.
 
 ***
 
