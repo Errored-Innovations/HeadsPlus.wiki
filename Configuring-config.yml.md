@@ -8,6 +8,7 @@ Contents:
 - [Perks](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-config.yml#section-5-perks)
 - [Mechanics](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-config.yml#section-6-mechanics)
 - [Autograb](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-config.yml#section-7-autograb)
+- [Locale](https://github.com/Thatsmusic99/HeadsPlus/wiki/Configuring-config.yml#locale)
 
 # Section 1: Blacklisting
 This is what handles the blocking of heads or events.
