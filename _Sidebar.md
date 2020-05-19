@@ -1,6 +1,7 @@
 ## Contents
 - [Home](https://github.com/Thatsmusic99/HeadsPlus/wiki)
 - [FAQ](https://github.com/Thatsmusic99/HeadsPlus/wiki/Common-Issues-and-Questions)
+- [Credits](https://github.com/Thatsmusic99/HeadsPlus/wiki/Special-Thanks)
 
 ***
 ### Basics
