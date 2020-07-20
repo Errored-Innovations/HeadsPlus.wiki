@@ -48,3 +48,8 @@ Using /sellhead player.
 
 ### Even though I disabled head drops for X mob, their head still drops.
 Please make sure you haven't got a second plugin that handles mob drops by reviewing the functions and overviews of your other plugins. Although it is not made obvious, it has been reported to me that fellow heads plugin EpicHeads also causes head drops. 
+
+***
+
+### Mobs aren't dropping their heads!
+If you are spawning in mobs through custom commands (such as Essentials' /spawnmob) or through spawn eggs, then HeadsPlus is using default exploit protection to stop players gaining a large number of heads through cheating.
