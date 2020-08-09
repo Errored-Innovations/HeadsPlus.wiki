@@ -4,7 +4,7 @@
 - [Credits](https://github.com/Thatsmusic99/HeadsPlus/wiki/Special-Thanks)
 
 ***
-## Basics
+### Basics
 - [Permissions](https://github.com/Thatsmusic99/HeadsPlus/wiki/Permissions)
 - [Commands](https://github.com/Thatsmusic99/HeadsPlus/wiki/Commands)
 - Error Codes (soon)
@@ -13,7 +13,7 @@
 
 ***
 
-## Features
+### Features
 - [Custom Heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads)
 - [Mob drops](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#collecting-heads-from-mobs)
 - [Selling heads](https://github.com/Thatsmusic99/HeadsPlus/wiki/Main-Plugin-Elements-for-Players#selling-heads-from-mobs)
