@@ -3,6 +3,13 @@ As of currently, the main way to create custom heads in HeadsPlus is to use the 
 As the addhead command goes you through the steps to add heads already, this page only covers adding heads via the configuration file.
 
 Contents:
+- [Configuring customheads.yml](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads#configuring-customheadsyml)
+  - [Price](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads#price)
+  - [Section](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads#section)
+  - [Database Inclusive](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads#database-value)
+  - [Display Name](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads#display-name)
+  - [Texture](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads#the-texture)
+- [Custom heads in other Config Files](https://github.com/Thatsmusic99/HeadsPlus/wiki/Custom-(Textured)-Heads#use-in-other-configuration-files)
 
 # Configuring customheads.yml
 To start off adding a custom head, you need a unique identifier for it. Take for example a bush with purple flowers. Keep it simple, and add this as a line, if you want to the top of the heads section:
@@ -19,6 +26,7 @@ Next to add is the price. In most options, you'll find that the option set for t
 
     options:
       default-price: 10.0
+
 In other words, if you set the price to default on an individual head, it will automatically set that price to 10.0:
 
     heads:
@@ -31,6 +39,14 @@ Although if you want the head to be free, you can just use the free option:
       bush_purple_flowers:
         price: free
 Or just set the price to a double value, for example 20.0 if you want to be a bit pricey.
+
+If you've specified a special price for a specific world, it will take the price from that instead. You can specify a price for a specific world using the following:
+   
+    options:
+      price-per-world:
+        world: 15.0
+
+So when a player tries to buy a head in "world", they will be charged $15 instead of $10.
 
 ### Section
 If you want the head to appear in the heads selector, you have to assign it to a section. Valid sections are listed at the bottom of the config, under heads:
