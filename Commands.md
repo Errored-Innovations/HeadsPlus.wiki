@@ -182,6 +182,13 @@ Contents:
 
 ### `/headsplus debug player`
 
-**Usage:** /headsplus debug player  
+**Usage:** /headsplus debug player \<Player>  
 **Description:** Dumps a debug file about a player.  
 **Permission:** headsplus.maincommand.debug.player
+
+### `/headsplus debug verbose`
+
+**Usage:** /headsplus debug verbose <off|Event Name> [Arguments]  
+**Description:** Used to debug event listeners in HeadsPlus.  
+**Permission:** headsplus.maincommand.debug.verbose
+
