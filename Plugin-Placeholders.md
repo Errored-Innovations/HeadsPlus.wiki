@@ -49,12 +49,15 @@ Examples include:
 
 Displays the top player's name in a specific category, a specific mob type, and the position. Key words are as following:
 
-- Valid **CATEGORY** inputs: selling, hunting, crafting (must be lowercase)
+- Valid **CATEGORY** inputs: SELLING, HUNTING, CRAFTING
 - Valid **ENTITY** inputs include: total, pig, cavespider and any mob name that **is lowercase and has underscores removed** (a full list from Spigot is [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html), but mob names may vary from version, and not all EntityTypes are used in HeadsPlus)
 - **NUMBER** is the position on the scoreboard, which starts at 0 (so 0 is 1st, 1 is 2nd, etc)
 - **player** can also be replaced with score to return the player's **score**.
 
 Examples:
 
-    %headsplus_top_selling_total_0_player% - %headsplus_top_selling_total_0_score% (Thatsmusic99 - 236)
-    %headsplus_top_hunting_zombie_3_player% - %headsplus_top_hunting_zombie_3_score% (Basher372 - 42)
+    %headsplus_top_CRAFTING_0_player% - %headsplus_top_CRAFTING_0_score% (Thatsmusic99 - 236)  
+    %headsplus_top_HUNTING_entity=ZOMBIE_3_player% - %headsplus_top_HUNTING_zombie_3_score% (Basher372 - 42)
+
+    %headsplus_top_HUNTING_HP#iron_golem_0_player%  
+    %headsplus_top_HUNTING_HP#iron_golem,entity=IRON_GOLEM_0_player%
