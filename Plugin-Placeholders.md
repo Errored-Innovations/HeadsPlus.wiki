@@ -45,19 +45,19 @@ Examples include:
 
 ## Rankings placeholders
 
-### %headsplus_top_CATEGORY_ENTITY_NUMBER_player%
+### %headsplus_top_CATEGORY_entity=ENTITY,HP#HEAD_ID_NUMBER_player%
 
-Displays the top player's name in a specific category, a specific mob type, and the position. Key words are as following:
+Displays the top player's name in a specific category, a specific mob type, and the position. Keywords are as follows:
 
 - Valid **CATEGORY** inputs: SELLING, HUNTING, CRAFTING
-- Valid **ENTITY** inputs include: total, pig, cavespider and any mob name that **is lowercase and has underscores removed** (a full list from Spigot is [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html), but mob names may vary from version, and not all EntityTypes are used in HeadsPlus)
-- **NUMBER** is the position on the scoreboard, which starts at 0 (so 0 is 1st, 1 is 2nd, etc)
+- Valid **ENTITY** inputs include: PIG, CAVE_SPIDER and any mob name (a full list from Spigot is [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html), but mob names may vary from version, and not all EntityTypes are used in HeadsPlus)
+- Valid **HEAD_ID** that is in the heads.yml file.
+- **NUMBER** is the position on the scoreboard, which starts at 0 (so 0 is 1st, 1 is 2nd, etc.)
 - **player** can also be replaced with score to return the player's **score**.
 
 Examples:
 
     %headsplus_top_CRAFTING_0_player% - %headsplus_top_CRAFTING_0_score% (Thatsmusic99 - 236)  
     %headsplus_top_HUNTING_entity=ZOMBIE_3_player% - %headsplus_top_HUNTING_zombie_3_score% (Basher372 - 42)
-
     %headsplus_top_HUNTING_HP#iron_golem_0_player%  
     %headsplus_top_HUNTING_HP#iron_golem,entity=IRON_GOLEM_0_player%
